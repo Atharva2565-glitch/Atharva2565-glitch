@@ -4,11 +4,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F04B22&center=true&width=660&lines=Hi%2C+I%27m+Atharva+Suryawanshi;BCA+Student+from+Sangli%2C+India;Python+%26+AI%2FML+Explorer;Full-Stack+Developer)](https://github.com/Atharva2565-glitch)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F04B22&center=true&width=660&lines=Hi%2C+I%27m+Atharva+Suryawanshi;JavaScript+-+Java+-+C+Developer;Full-Stack+%28MERN%29+Builder;Open+to+opportunities)](https://github.com/Atharva2565-glitch)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Atharva2565-glitch&label=Profile+Views&color=f04b22&style=for-the-badge)
 
-**BCA student & developer who learns by building** — Java applications, full-stack web apps and classic CS labs. Currently exploring **Python, AI/ML and the MERN stack**.
+**BCA student & developer who learns by building** — Java applications, full-stack web apps and classic CS labs. I work in **JavaScript, Java and C**.
 
 [Portfolio](https://atharva2565-glitch.github.io/code-with-atharva-portfolio/) · [LinkedIn](https://www.linkedin.com/in/atharva-suryawanshi-081b632b9) · [Instagram](https://www.instagram.com/atharva__2565/)
 
@@ -40,15 +40,25 @@
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=python,java,c,cpp,javascript,react,nodejs,express,mongodb,html,css,git,github,vscode,linux&theme=dark&perline=8)
+![Skills](https://skillicons.dev/icons?i=javascript,java,c,html,css,react,nodejs,express,mongodb,git,github,vscode&theme=dark&perline=8)
 
 </div>
 
-**Languages:** Python · Java · C · C++ · JavaScript
-**Frontend:** HTML · CSS · React
+**Languages I work in:** JavaScript · Java · C · HTML · CSS
+**Frontend:** React · HTML · CSS
 **Backend & Data:** Node.js · Express · MongoDB
-**Tools:** Git · GitHub · VS Code · Linux
-**Exploring:** AI/ML · NumPy · Data Science
+**Tools:** Git · GitHub · VS Code
+
+---
+
+## Languages I Work In
+
+<div align="center">
+  <img src="assets/language-bar.jpg" alt="Languages Atharva works in by source bytes: JavaScript 36%, C 30%, CSS 16%, HTML 11%, Java 7%" width="100%">
+</div>
+
+**Currently shipping:** new projects on GitHub — they appear in my portfolio automatically.
+**Currently focused on:** deeper JavaScript and systems programming in C.
 
 ---
 
