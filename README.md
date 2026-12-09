@@ -16,7 +16,23 @@
 
 ---
 
-## Tech Stack
+## 01 / From Thought To Thing
+
+<div align="center">
+  <img src="assets/ideas-poster.jpg" alt="Ideas. Built Different. — Ideate, Engineer, Ship" width="100%">
+</div>
+
+---
+
+## 02 / More Than A Job Title
+
+<div align="center">
+  <img src="assets/about-poster.jpg" alt="More than a job title — BCA student, learn by building, open to opportunities" width="100%">
+</div>
+
+---
+
+## Tools Change. Curiosity Doesn't.
 
 <div align="center">
   <img src="assets/tech-orbit.jpg" alt="Tech orbit: Python, Java, C, JavaScript, React, Node.js, MongoDB, AI/ML around AS" width="100%">
@@ -36,7 +52,15 @@
 
 ---
 
-## Featured Projects
+## $ whoami
+
+<div align="center">
+  <img src="assets/terminal-ascii.jpg" alt="Terminal window with ASCII portrait and stats: 10 repositories, 85+ contributions, 46+ C programs, 2 live demos" width="100%">
+</div>
+
+---
+
+## Things I've Built
 
 | Project | Description |
 |---|---|
@@ -46,6 +70,14 @@
 | [**operating-systems-in-c**](https://github.com/Atharva2565-glitch/operating-systems-in-c) | 16 classic OS programs: scheduling, memory fit, page replacement, Banker's algorithm, disk scheduling |
 | [**c-programming-lab**](https://github.com/Atharva2565-glitch/c-programming-lab) | 30 C programs — basics, sorting/searching, strings, patterns, recursion, data structures |
 | [**light-bill-splitter**](https://github.com/Atharva2565-glitch/light-bill-splitter) | Electricity bill splitter for shops/flats by meter readings — [live demo](https://atharva2565-glitch.github.io/light-bill-splitter/) |
+
+---
+
+## Real Work. Real Impact.
+
+<div align="center">
+  <img src="assets/id-card.jpg" alt="Builder credentials ID card — 10 repositories, 46+ programs shipped, 2 live demos" width="100%">
+</div>
 
 ---
 
@@ -83,10 +115,6 @@
 
 </div>
 
----
-
 <div align="center">
-
-**Build. Experiment. Innovate.** — Code With Atharva
-
+  <img src="assets/closing-banner.jpg" alt="Let's build something great" width="100%">
 </div>
