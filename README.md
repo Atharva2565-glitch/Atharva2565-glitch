@@ -1,6 +1,10 @@
 <div align="center">
+  <img src="assets/hero-banner.jpg" alt="Atharva Suryawanshi — Software Developer & AI/ML Explorer" width="100%">
+</div>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=F04B22&center=true&width=660&lines=Hi%2C+I%27m+Atharva+Suryawanshi;BCA+Student+from+Sangli%2C+India;Python+%26+AI%2FML+Explorer;Full-Stack+Developer)](https://github.com/Atharva2565-glitch)
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F04B22&center=true&width=660&lines=Hi%2C+I%27m+Atharva+Suryawanshi;BCA+Student+from+Sangli%2C+India;Python+%26+AI%2FML+Explorer;Full-Stack+Developer)](https://github.com/Atharva2565-glitch)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Atharva2565-glitch&label=Profile+Views&color=f04b22&style=for-the-badge)
 
@@ -13,6 +17,10 @@
 ---
 
 ## Tech Stack
+
+<div align="center">
+  <img src="assets/tech-orbit.jpg" alt="Tech orbit: Python, Java, C, JavaScript, React, Node.js, MongoDB, AI/ML around AS" width="100%">
+</div>
 
 <div align="center">
 
@@ -28,17 +36,6 @@
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-[![Atharva's GitHub stats](https://github-readme-stats.vercel.app/api?username=Atharva2565-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f04b22&icon_color=f04b22&text_color=ffffff)](https://github.com/Atharva2565-glitch)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva2565-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f04b22)](https://github.com/Atharva2565-glitch)
-
-</div>
-
----
-
 ## Featured Projects
 
 | Project | Description |
@@ -49,6 +46,29 @@
 | [**operating-systems-in-c**](https://github.com/Atharva2565-glitch/operating-systems-in-c) | 16 classic OS programs: scheduling, memory fit, page replacement, Banker's algorithm, disk scheduling |
 | [**c-programming-lab**](https://github.com/Atharva2565-glitch/c-programming-lab) | 30 C programs — basics, sorting/searching, strings, patterns, recursion, data structures |
 | [**light-bill-splitter**](https://github.com/Atharva2565-glitch/light-bill-splitter) | Electricity bill splitter for shops/flats by meter readings — [live demo](https://atharva2565-glitch.github.io/light-bill-splitter/) |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+[![Atharva's GitHub stats](https://github-readme-stats.vercel.app/api?username=Atharva2565-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f04b22&icon_color=f04b22&text_color=ffffff)](https://github.com/Atharva2565-glitch)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva2565-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f04b22)](https://github.com/Atharva2565-glitch)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Atharva2565-glitch&theme=dark&hide_border=true&background=0d1117&stroke=f04b22&ring=f04b22&currStreakLabel=f04b22)](https://github.com/Atharva2565-glitch)
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharva2565-glitch/Atharva2565-glitch/output/github-contribution-grid-snake-dark.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Atharva2565-glitch/Atharva2565-glitch/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
 
 ---
 
