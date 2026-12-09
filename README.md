@@ -18,29 +18,45 @@
 
 ## 01 / From Thought To Thing
 
-<div align="center">
-  <img src="assets/ideas-poster.jpg" alt="Ideas. Built Different. — Ideate, Engineer, Ship" width="100%">
-</div>
+### IDEAS. BUILT DIFFERENT.
+
+`> turn_curiosity_into_impact()`
+
+| 01 · IDEATE | 02 · ENGINEER | 03 · SHIP |
+|---|---|---|
+| Sketch the idea, write the smallest working version | Build it properly — APIs, data, edge cases | Polish, document, deploy, share |
+
+- **Full-Stack Web Systems** — React · Node.js · Express · MongoDB
+- **Core CS Labs** — Operating Systems · C Programming · DBMS foundations
+- **Web Apps, Shipped Live** — Portfolio · Bill Splitter · Student CRUD
 
 ---
 
 ## 02 / More Than A Job Title
 
-<div align="center">
-  <img src="assets/about-poster.jpg" alt="More than a job title — BCA student, learn by building, open to opportunities" width="100%">
-</div>
+- **01 · BCA STUDENT** — Learning CS by building real projects, every day
+- **02 · LEARN BY BUILDING** — Java apps, MERN systems and classic CS labs shipped on GitHub
+- **03 · OPEN TO OPPORTUNITIES** — Internships, collaborations and curious conversations
+
+*Sangli → The World*
 
 ---
 
 ## Tools Change. Curiosity Doesn't.
 
+**Languages I work in**
+
 <div align="center">
-  <img src="assets/tech-orbit.jpg" alt="Tech orbit: Python, Java, C, JavaScript, React, Node.js, MongoDB, AI/ML around AS" width="100%">
+
+![Languages](https://skillicons.dev/icons?i=javascript,java,c,html,css&theme=dark&perline=5)
+
 </div>
 
+**Frameworks & tools I use**
+
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=javascript,java,c,html,css,react,nodejs,express,mongodb,git,github,vscode&theme=dark&perline=8)
+![Tools](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,git,github,vscode&theme=dark&perline=7)
 
 </div>
 
@@ -64,9 +80,41 @@
 
 ## $ whoami
 
-<div align="center">
-  <img src="assets/terminal-ascii.jpg" alt="Terminal window with ASCII portrait and stats: 10 repositories, 85+ contributions, 46+ C programs, 2 live demos" width="100%">
-</div>
+```text
+$ ./whoami.sh
+                         -----
+                     ----------------
+      ----------------++++++++++-------
+   -------+++++++++++++++***++++++++----
+  -----++++++++++++**********++++++++---       -----
+  ---++++++++++**************+++++++++---     ----------
+  ---++++++++++*************++++++++++---     ----------
+ ----++++++++++++*********+++++++---------   -----------
+ -------------++++++*****++++-------------   -----------
+ ---------------+++++***++++--------++++----------------
+ ---++---------+++++++**++++++---++++++++--------     --
+----++++++++++++++++++**+++++++++++++++++---+++--
+---++++++++++++++++++****++++++++++++++++++++++--
+---+++++++*****++++++****++++*********++++++++--
+---+++++********++++++**+++++*********++++++++--
+----+++++******+++++++++++++++*******++++------
+----+++++++++++++++++++++++++++++++++++++-----
+-----+++++++++++++++++++++++++++++++++++---
+  ---+++++++++++++++++++++++++++++++++++--
+   ---+++++++++++++++++++++++++++++++++---
+    ---+++++++++++++++++++++++++++++++---
+     ---+----+++++++++++++++++++++++++---
+     -----------++++++++++++++++++++++---
+     ---------------+++++----------+++---
+     -----------------------------+++++--
+
+$ ./stats.sh
+Repositories : 10
+Contributions: 85+
+C programs   : 46+
+Live demos   : 02
+Current streak: ACTIVE
+```
 
 ---
 
@@ -83,11 +131,25 @@
 
 ---
 
+## Future Goals — What I'm Learning Next
+
+| Goal | Why | Next step |
+|---|---|---|
+| **Python & AI/ML** | Data and intelligent apps are where I want to grow next | NumPy + pandas basics, then a first ML mini-project (e.g. a student-marks predictor) |
+| **DSA in C & Java** | Strong foundations for placements and MCA | Weekly programs: trees, graphs and recursion problems added to my C lab |
+| **JavaScript depth + MERN polish** | Ship production-grade full-stack apps | Deploy the MERN/CRUD demos live, harden auth, improve errors & UX |
+| **Systems programming depth** | My OS lab is the base — go deeper | File-system simulator, paging visualizer, more scheduling variants |
+| **Open source & craft** | Learn from real codebases, build in public | Contribute fixes/docs to small OSS projects; keep every repo documented & demo-ready |
+
+---
+
 ## Real Work. Real Impact.
 
-<div align="center">
-  <img src="assets/id-card.jpg" alt="Builder credentials ID card — 10 repositories, 46+ programs shipped, 2 live demos" width="100%">
-</div>
+| Repositories | Programs shipped | Live demos |
+|---:|---:|---:|
+| **10** | **46+** | **02** |
+
+*Public snapshot — live numbers in GitHub Stats below.*
 
 ---
 
@@ -126,5 +188,6 @@
 </div>
 
 <div align="center">
-  <img src="assets/closing-banner.jpg" alt="Let's build something great" width="100%">
+  <h2>LET'S BUILD SOMETHING GREAT.</h2>
+  <p>Open to opportunities · Sangli, India</p>
 </div>
